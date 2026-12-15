@@ -1,0 +1,2 @@
+-r requirements.txt
+kaldi-native-fbank==1.23.3

@@ -1,0 +1,22 @@
+OnlyMe portable release · third-party components
+
+VoxLock 1.3.1 INT8, Arbaz Siddiqui
+https://huggingface.co/arbazsiddiqui/voxlock/tree/2413b292bc2c337bfc19a9802aaf3e011e68e9c4
+Apache License 2.0. See Apache-2.0.txt and VoxLock-NOTICE.txt.
+This package contains the unchanged enroll.onnx and chunk_int8.onnx weights.
+
+CAM++ speech_campplus_sv_zh-cn_16k-common, ModelScope / 3D-Speaker
+https://www.modelscope.cn/models/iic/speech_campplus_sv_zh-cn_16k-common
+ONNX export distributed by sherpa-onnx
+https://github.com/k2-fsa/sherpa-onnx/releases/tag/speaker-recongition-models
+Apache License 2.0. See Apache-2.0.txt. The ONNX file is renamed campplus.onnx.
+
+ONNX Runtime 1.19.2, Microsoft Corporation
+https://github.com/microsoft/onnxruntime/releases/tag/v1.19.2
+See ONNXRuntime-LICENSE.txt and ONNXRuntime-ThirdPartyNotices.txt.
+
+Microsoft Visual C++ runtime files, Microsoft Corporation
+Distributed under the applicable Visual Studio redistributable terms.
+
+VB-CABLE and Virtual Audio Cable are separate third-party products.
+Their installers, drivers and license rights are not included in this package.

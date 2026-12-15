@@ -1,0 +1,115 @@
+{
+  "trailing_window_ms": 640,
+  "hop_ms": 160,
+  "simulated_compute_ms": 40,
+  "threshold": 0.3,
+  "note": "Offline post-test. No future access. Each 8 s case gets a fresh state. Silence used only for an explicit gate, not SI-SDR credit.",
+  "original": {
+    "n": 34,
+    "absent_reduction": {
+      "n": 12,
+      "min": 0.00994997265430797,
+      "median": 0.5878783636047764,
+      "max": 37.255239244678016
+    },
+    "neither_reduction": {
+      "n": 6,
+      "min": 2.8886894058091777,
+      "median": 7.528721671403925,
+      "max": 26.001808798398145
+    },
+    "solo_prefix_drops_10db": 0,
+    "absent_prefix_leak_within_10db": 10,
+    "solo_output_sisdr": {
+      "n": 4,
+      "min": 19.3783607362068,
+      "median": 20.998908247502037,
+      "max": 38.38290137653911
+    },
+    "equal_pair_improvement": {
+      "n": 12,
+      "min": -2.171657809579907,
+      "median": 0.8212714902367668,
+      "max": 5.635344462169413
+    },
+    "equal_pair_silent": 0,
+    "equal_pair_level_delta": {
+      "n": 12,
+      "min": -2.904551269659283,
+      "median": -0.26212156752641924,
+      "max": 1.768931463048819
+    }
+  },
+  "open": {
+    "n": 34,
+    "absent_reduction": {
+      "n": 12,
+      "min": 5.094141218692712,
+      "median": 12.060027828054817,
+      "max": 37.255239244678016
+    },
+    "neither_reduction": {
+      "n": 6,
+      "min": 9.266547336061404,
+      "median": 17.65975525303584,
+      "max": 44.78060996648958
+    },
+    "solo_prefix_drops_10db": 0,
+    "absent_prefix_leak_within_10db": 10,
+    "solo_output_sisdr": {
+      "n": 4,
+      "min": 1.0067538650071426,
+      "median": 8.878524806662979,
+      "max": 22.16194736909088
+    },
+    "equal_pair_improvement": {
+      "n": 12,
+      "min": -12.0762418231782,
+      "median": -5.149052196919279,
+      "max": 3.885270444320423
+    },
+    "equal_pair_silent": 0,
+    "equal_pair_level_delta": {
+      "n": 12,
+      "min": -7.723530271810553,
+      "median": -3.702598331800033,
+      "max": 0.36273427528045943
+    }
+  },
+  "closed": {
+    "n": 34,
+    "absent_reduction": {
+      "n": 12,
+      "min": 5.979447429733547,
+      "median": 213.97940029185906,
+      "max": 213.97940049198314
+    },
+    "neither_reduction": {
+      "n": 6,
+      "min": 14.489231051496375,
+      "median": 216.99972393135783,
+      "max": 217.02624919486504
+    },
+    "solo_prefix_drops_10db": 4,
+    "absent_prefix_leak_within_10db": 0,
+    "solo_output_sisdr": {
+      "n": 4,
+      "min": -0.6493258449717741,
+      "median": 4.10196012035113,
+      "max": 11.618646816820375
+    },
+    "equal_pair_improvement": {
+      "n": 11,
+      "min": -20.804585809145927,
+      "median": -7.153831483123342,
+      "max": 4.219602978792352
+    },
+    "equal_pair_silent": 1,
+    "equal_pair_level_delta": {
+      "n": 12,
+      "min": -213.9793997413894,
+      "median": -7.23168313162579,
+      "max": -0.07576741542111876
+    }
+  }
+}

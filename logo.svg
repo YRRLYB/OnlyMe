@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-labelledby="onlyme-title onlyme-desc">
+  <title id="onlyme-title">OnlyMe 只传我</title>
+  <desc id="onlyme-desc">Minimalist icon for OnlyMe: five precision vertical voice bars set inside a matte obsidian continuous squircle, brightest pure white at the center and smoothly fading darker toward the left and right edges.</desc>
+
+  <defs>
+    <!-- Eased multi-stop matte anodized obsidian surface -->
+    <linearGradient id="surface" gradientUnits="userSpaceOnUse" x1="256" y1="16" x2="256" y2="496">
+      <stop offset="0%" stop-color="#222227"/>
+      <stop offset="14%" stop-color="#19191E"/>
+      <stop offset="44%" stop-color="#121216"/>
+      <stop offset="78%" stop-color="#0C0C0F"/>
+      <stop offset="100%" stop-color="#09090C"/>
+    </linearGradient>
+
+    <!-- Subtle top-center studio overhead specular falloff -->
+    <radialGradient id="overhead" cx="50%" cy="4%" r="62%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+      <stop offset="42%" stop-color="#FFFFFF" stop-opacity="0.025"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Machined edge catchlight: bright top edge catching light, crisp subtle bottom separation -->
+    <linearGradient id="bevel" gradientUnits="userSpaceOnUse" x1="256" y1="16" x2="256" y2="496">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.24"/>
+      <stop offset="18%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="72%" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.09"/>
+    </linearGradient>
+
+    <!-- Unified horizontal eased luminance gradient across all 5 bars: pure white center -> smoothly darker left & right -->
+    <linearGradient id="wave-fade" gradientUnits="userSpaceOnUse" x1="109" y1="256" x2="403" y2="256">
+      <stop offset="0%" stop-color="#4A4A57"/>
+      <stop offset="12%" stop-color="#6A6A7A"/>
+      <stop offset="22%" stop-color="#848494"/>
+      <stop offset="33%" stop-color="#B6B6C4"/>
+      <stop offset="43%" stop-color="#F7F7FA"/>
+      <stop offset="50%" stop-color="#FFFFFF"/>
+      <stop offset="57%" stop-color="#F7F7FA"/>
+      <stop offset="67%" stop-color="#B6B6C4"/>
+      <stop offset="78%" stop-color="#848494"/>
+      <stop offset="88%" stop-color="#6A6A7A"/>
+      <stop offset="100%" stop-color="#4A4A57"/>
+    </linearGradient>
+
+    <!-- Subtle vertical sculptural glaze for tactile material depth -->
+    <linearGradient id="bar-glaze" gradientUnits="userSpaceOnUse" x1="256" y1="118" x2="256" y2="394">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.16"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.16"/>
+    </linearGradient>
+
+    <!-- Subtle rim highlight for side bars -->
+    <linearGradient id="side-rim" gradientUnits="userSpaceOnUse" x1="256" y1="168" x2="256" y2="344">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.24"/>
+    </linearGradient>
+
+    <!-- Physical elevation shadow under the central pure-white voice bar -->
+    <filter id="lift" x="-40%" y="-20%" width="180%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#000000" flood-opacity="0.62"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+
+    <!-- Soft grounded shadow for flanking bars -->
+    <filter id="lift-soft" x="-30%" y="-20%" width="160%" height="140%">
+      <feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#000000" flood-opacity="0.42"/>
+    </filter>
+  </defs>
+
+  <!-- Continuous G2-Smooth Squircle Surface -->
+  <path d="M 176 16 L 336 16 C 404 16 436.5 19.5 464.5 47.5 C 492.5 75.5 496 108 496 176 L 496 336 C 496 404 492.5 436.5 464.5 464.5 C 436.5 492.5 404 496 336 496 L 176 496 C 108 496 75.5 492.5 47.5 464.5 C 19.5 436.5 16 404 16 336 L 16 176 C 16 108 19.5 75.5 47.5 47.5 C 75.5 19.5 108 16 176 16 Z" fill="url(#surface)"/>
+  <path d="M 176 16 L 336 16 C 404 16 436.5 19.5 464.5 47.5 C 492.5 75.5 496 108 496 176 L 496 336 C 496 404 492.5 436.5 464.5 464.5 C 436.5 492.5 404 496 336 496 L 176 496 C 108 496 75.5 492.5 47.5 464.5 C 19.5 436.5 16 404 16 336 L 16 176 C 16 108 19.5 75.5 47.5 47.5 C 75.5 19.5 108 16 176 16 Z" fill="url(#overhead)"/>
+  <path d="M 176.42 17.25 L 335.58 17.25 C 403.23 17.25 435.56 20.74 463.41 48.59 C 491.26 76.44 494.75 108.77 494.75 176.42 L 494.75 335.58 C 494.75 403.23 491.26 435.56 463.41 463.41 C 435.56 491.26 403.23 494.75 335.58 494.75 L 176.42 494.75 C 108.77 494.75 76.44 491.26 48.59 463.41 C 20.74 435.56 17.25 403.23 17.25 335.58 L 17.25 176.42 C 17.25 108.77 20.74 76.44 48.59 48.59 C 76.44 20.74 108.77 17.25 176.42 17.25 Z" fill="none" stroke="url(#bevel)" stroke-width="2.2"/>
+
+  <!-- Flanking Voice Bars: Smoothly Attenuating Left & Right (Exact 28px Swiss Grid) -->
+  <g filter="url(#lift-soft)">
+    <!-- Outer Left -->
+    <rect x="109" y="209" width="34" height="94" rx="17" fill="url(#wave-fade)"/>
+    <rect x="109" y="209" width="34" height="94" rx="17" fill="url(#bar-glaze)"/>
+    <rect x="109.75" y="209.75" width="32.5" height="92.5" rx="16.25" fill="none" stroke="url(#side-rim)" stroke-width="1.2"/>
+
+    <!-- Inner Left -->
+    <rect x="171" y="168" width="34" height="176" rx="17" fill="url(#wave-fade)"/>
+    <rect x="171" y="168" width="34" height="176" rx="17" fill="url(#bar-glaze)"/>
+    <rect x="171.75" y="168.75" width="32.5" height="174.5" rx="16.25" fill="none" stroke="url(#side-rim)" stroke-width="1.2"/>
+
+    <!-- Inner Right -->
+    <rect x="307" y="168" width="34" height="176" rx="17" fill="url(#wave-fade)"/>
+    <rect x="307" y="168" width="34" height="176" rx="17" fill="url(#bar-glaze)"/>
+    <rect x="307.75" y="168.75" width="32.5" height="174.5" rx="16.25" fill="none" stroke="url(#side-rim)" stroke-width="1.2"/>
+
+    <!-- Outer Right -->
+    <rect x="369" y="209" width="34" height="94" rx="17" fill="url(#wave-fade)"/>
+    <rect x="369" y="209" width="34" height="94" rx="17" fill="url(#bar-glaze)"/>
+    <rect x="369.75" y="209.75" width="32.5" height="92.5" rx="16.25" fill="none" stroke="url(#side-rim)" stroke-width="1.2"/>
+  </g>
+
+  <!-- Central Active Isolated Voice ("只传我" — Peak Pure White) -->
+  <g filter="url(#lift)">
+    <rect x="233" y="118" width="46" height="276" rx="23" fill="url(#wave-fade)"/>
+    <rect x="233" y="118" width="46" height="276" rx="23" fill="url(#bar-glaze)"/>
+    <rect x="233.75" y="118.75" width="44.5" height="274.5" rx="22.25" fill="none" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="1.2"/>
+  </g>
+</svg>

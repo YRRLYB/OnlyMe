@@ -1,0 +1,180 @@
+{
+  "speakers": {
+    "A": {
+      "speaker": "SSB0736",
+      "enroll": [
+        "SSB07360006.wav",
+        "SSB07360012.wav"
+      ],
+      "test": [
+        "SSB07360046.wav",
+        "SSB07360031.wav"
+      ]
+    },
+    "B": {
+      "speaker": "SSB0717",
+      "enroll": [
+        "SSB07170016.wav",
+        "SSB07170067.wav"
+      ],
+      "test": [
+        "SSB07170004.wav",
+        "SSB07170049.wav"
+      ]
+    },
+    "C": {
+      "speaker": "SSB0407",
+      "enroll": [
+        "SSB04070024.wav",
+        "SSB04070029.wav",
+        "SSB04070042.wav",
+        "SSB04070045.wav"
+      ],
+      "test": [
+        "SSB04070075.wav",
+        "SSB04070081.wav",
+        "SSB04070197.wav",
+        "SSB04070229.wav"
+      ]
+    },
+    "D": {
+      "speaker": "SSB0607",
+      "enroll": [
+        "SSB06070044.wav",
+        "SSB06070122.wav",
+        "SSB06070163.wav",
+        "SSB06070166.wav"
+      ],
+      "test": [
+        "SSB06070060.wav",
+        "SSB06070087.wav",
+        "SSB06070171.wav",
+        "SSB06070368.wav"
+      ]
+    }
+  },
+  "revision": "f20d5db4a31fe779ef07bb1af4ea92da5c786622",
+  "base_url": "https://huggingface.co/datasets/AISHELL/AISHELL-3/resolve/f20d5db4a31fe779ef07bb1af4ea92da5c786622/",
+  "files": [
+    {
+      "path": "test/wav/SSB0736/SSB07360006.wav",
+      "sha256": "0f56de383d8de3f05de8cfccee8be09271136da3504faeaf6d22c7c74789c3d0",
+      "size": 376950
+    },
+    {
+      "path": "test/wav/SSB0736/SSB07360012.wav",
+      "sha256": "b5e0e71d8df10be3f93e16b694dd6c268f486518392b3a20a6e0661f1914fef5",
+      "size": 438390
+    },
+    {
+      "path": "test/wav/SSB0736/SSB07360046.wav",
+      "sha256": "074a126bdff08622e8cf81251709b962f711952aa6d2fdbb98ff20ffe2c93f29",
+      "size": 241782
+    },
+    {
+      "path": "test/wav/SSB0736/SSB07360031.wav",
+      "sha256": "480dd65ee0c50f601b3440d35abc20effce3bb136b51d0d51eab2be43cbbaf1c",
+      "size": 401526
+    },
+    {
+      "path": "test/wav/SSB0717/SSB07170016.wav",
+      "sha256": "d140560c12bd548b296b02fe4febd6d7599a4a988f674987c8d0a47b1d494e7f",
+      "size": 434294
+    },
+    {
+      "path": "test/wav/SSB0717/SSB07170067.wav",
+      "sha256": "36fc1472a5a3c62f899db94a25ab76b79d260be097bf969a2e4ac727cd733bf9",
+      "size": 413814
+    },
+    {
+      "path": "test/wav/SSB0717/SSB07170004.wav",
+      "sha256": "11800c1a049cce9cb35873c05434893536d60a3f4de0cf123c063062cc2b6ae9",
+      "size": 323702
+    },
+    {
+      "path": "test/wav/SSB0717/SSB07170049.wav",
+      "sha256": "7e0de394921e081d5e5f3d13c0bad56c7149d722a9a0f4f2c763c77db1cca1be",
+      "size": 258166
+    },
+    {
+      "path": "test/wav/SSB0407/SSB04070024.wav",
+      "sha256": "a50fa207a65c1a564639cb22511945b73c0583eae2af330fcb15c797cde72e62",
+      "size": 135358
+    },
+    {
+      "path": "test/wav/SSB0407/SSB04070029.wav",
+      "sha256": "efc5ea5ae51cb59fd581fb2d06bff7eb6355e61269467ee21e7f742122adbecb",
+      "size": 132786
+    },
+    {
+      "path": "test/wav/SSB0407/SSB04070042.wav",
+      "sha256": "e7c7bc3c564f5feaa92e4b95a1b90501194fa24a70d0882e43a26b0f7462b2ca",
+      "size": 86858
+    },
+    {
+      "path": "test/wav/SSB0407/SSB04070045.wav",
+      "sha256": "16dc0ecba036dae58df03035b01c4d75d81e9db8bcc59365a7d7331a564a0f8e",
+      "size": 132776
+    },
+    {
+      "path": "test/wav/SSB0407/SSB04070075.wav",
+      "sha256": "c26243ef02d098b8dd691deb063b5360baf166711a951d73e402ab9005e49db8",
+      "size": 138026
+    },
+    {
+      "path": "test/wav/SSB0407/SSB04070081.wav",
+      "sha256": "4a226a6204eb2e979700803e883bc815a232e47cbadc8a45c7b02f0fa202b67e",
+      "size": 130222
+    },
+    {
+      "path": "test/wav/SSB0407/SSB04070197.wav",
+      "sha256": "ad85f7c8136326672cdf6ce5823dad0ac7b65205376a4ee0e68484004e489ed0",
+      "size": 125464
+    },
+    {
+      "path": "test/wav/SSB0407/SSB04070229.wav",
+      "sha256": "8236bd476d0a94767d5af2651b8664144990fd3d486067bcf1e0bbeb4631c505",
+      "size": 130966
+    },
+    {
+      "path": "test/wav/SSB0607/SSB06070044.wav",
+      "sha256": "f41b2369b2681f4058ac22aa63a5723f90eab6b3c37da39c7a631b13744febe2",
+      "size": 128818
+    },
+    {
+      "path": "test/wav/SSB0607/SSB06070122.wav",
+      "sha256": "5b89fca1beab5c49e2edd4b73d97963254fa65b57f78caaf5e302e10f481f7d1",
+      "size": 140618
+    },
+    {
+      "path": "test/wav/SSB0607/SSB06070163.wav",
+      "sha256": "73cbef100abfac3b75e40731716ccde666fad7d34b5402a6e356da0e6d438fbb",
+      "size": 135058
+    },
+    {
+      "path": "test/wav/SSB0607/SSB06070166.wav",
+      "sha256": "4916fb67c4af2b0356754f71b3acd4a113c1cc47b46d635f8a14dbe91503f241",
+      "size": 133392
+    },
+    {
+      "path": "test/wav/SSB0607/SSB06070060.wav",
+      "sha256": "d57521e0b9b83085185c49d4ff0fa5aa7f0038eb8de7324d8a70c68216d46c3e",
+      "size": 126616
+    },
+    {
+      "path": "test/wav/SSB0607/SSB06070087.wav",
+      "sha256": "214cbd106642723d9bb8500770b528055ececafa8be7f6d882fa3e529d041dcd",
+      "size": 128176
+    },
+    {
+      "path": "test/wav/SSB0607/SSB06070171.wav",
+      "sha256": "89803c99feafaadb8c39f39866d40768bcebb703a5d6ffc50a688268f1065682",
+      "size": 137060
+    },
+    {
+      "path": "test/wav/SSB0607/SSB06070368.wav",
+      "sha256": "d72ccde22d43e08255880035945f51e508bc8289bac5c69c963b28919b88db3e",
+      "size": 139068
+    }
+  ]
+}

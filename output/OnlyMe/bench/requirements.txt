@@ -1,0 +1,5 @@
+# 复现环境为 64 位 CPython 3.12，CPU 版推理。
+numpy==1.26.4
+onnxruntime==1.19.2
+soundfile==0.13.1
+soxr==0.5.0.post1
