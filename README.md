@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="logo.svg" alt="OnlyMe 只传我" width="128">
+</p>
+
 # 只传我 OnlyMe · Windows 低延迟单人游戏虚拟麦克风
 
 ## 普通用户版 · 无需微软硬件开发者账号
@@ -154,7 +158,7 @@ CAM++ 在注册时将每组与固定主声纹做相似度检查，避免通过�
 | `tools/onlyme_cli/` | 命令行工具 `onlyme.exe`（`devices` / `diagnose` / `enroll` / `delete-profile` / `replay` / `run`） |
 | `app/onlyme_tray/` | 轻量原生 Win32 托盘控制面板 `onlyme-tray.exe`（支持 `Ctrl+Alt+M` 全局静音、同步对比录音和本地试听） |
 | `tests/` | C++20 单元测试与故障注入测试 `onlyme_tests.exe` |
-| `output/OnlyMe/` | 原始研究包、离线实验基线、试听网页 `demo/Listen.html` 与实机测试卡 `ROOM_TEST.md` |
+| `output/OnlyMe/` | 研究文档（`OnlyMe.md`、`ROOM_TEST.md`、`START_HERE.md`）与离线基准脚本 `bench/`；`demo/` 试听页和 `evidence/` 实验记录为本地生成产物，不纳入版本库 |
 
 ---
 
@@ -206,9 +210,36 @@ build.bat --test
 
 ---
 
-## 模型与许可声明
+## 许可证
 
-- **VoxLock 1.3.1 INT8**：上游项目声明为 **Apache-2.0**；权重文件在运行时按固定 SHA-256 校验，未打包入源码分发。
-- **Scicom 10M / Agent 10M INT8**：上游仓库标注 `license: other`，权重许可尚未确定，**仅作本机研究评估**，不可打包分发。
-- **AISHELL-3** 测试样本：Apache-2.0（许可见 `output/OnlyMe/bench/LICENSE-AISHELL-3.txt`）。
-- **隐私边界**：声纹档案仅保存在本机当前 Windows 用户账户的 DPAPI 加密文件中，随时可一键覆写删除；程序运行期间零网络请求。
+本项目源代码采用 [MIT 许可证](LICENSE) 发布，Copyright (c) 2026 YRRLYB。
+
+第三方组件、模型权重和测试数据不适用 MIT 许可证，其授权条款以各自项目为准，详见下文。
+
+## 引入的开源项目
+
+| 项目 | 用途 | 许可证 |
+|---|---|---|
+| [VoxLock 1.3.1](https://huggingface.co/arbazsiddiqui/voxlock/tree/2413b292bc2c337bfc19a9802aaf3e011e68e9c4) | 本人声纹分离模型（`enroll.onnx`、`chunk_int8.onnx`）。本仓库不保存权重，运行时校验本地缓存；便携版随包分发权重，声明见 `packaging/VoxLock-NOTICE.txt`。 | Apache-2.0 |
+| [CAM++ / 3D-Speaker](https://www.modelscope.cn/models/iic/speech_campplus_sv_zh-cn_16k-common)（[sherpa-onnx ONNX 导出版](https://github.com/k2-fsa/sherpa-onnx/releases/tag/speaker-recongition-models)） | 声纹复核模型（`campplus.onnx`）。 | Apache-2.0 |
+| [ONNX Runtime 1.19.2](https://github.com/microsoft/onnxruntime/releases/tag/v1.19.2) | CPU 推理运行时。本地构建使用官方 C++ SDK，便携版随包分发 `onnxruntime.dll`。 | MIT |
+| [Cableloom](https://github.com/n3dypop/cableloom/tree/58f72a6abc0aec3672561c4c81c6618344f64643/driver) | OnlyMeMic 实验驱动的 WaveRT 端点支持、PortCls 注册与 INF 初始结构改编自该项目，详见 `driver/README.md`。 | MIT（见 `driver/LICENSE-Cableloom.txt`） |
+| [AISHELL-3](https://www.openslr.org/93) | 离线基准测试与公开试听样本。 | Apache-2.0（见 `output/OnlyMe/bench/LICENSE-AISHELL-3.txt`） |
+
+离线基准脚本使用的 Python 依赖（`numpy`、`onnxruntime`、`soundfile`、`soxr`、`kaldi-native-fbank`）列于 `output/OnlyMe/bench/requirements.txt` 和 `output/OnlyMe/bench/probe-requirements.txt`，遵循各自的上游许可证，未包含在便携版中。
+
+## 其他组件与使用限制
+
+- **VoxDesk 原生 48 kHz**：模型权重仅限非商用，不随本仓库或便携版分发，可通过 `tools/prepare_vox48.py --fetch` 单独下载，模型来源见 [VoxDesk 模型卡](https://huggingface.co/babihoba/VoxDesk-VoxLock-48kHz/tree/16b227a69e148b156ce61eb801d4deaf3d50c740)。
+- **Scicom 10M / Agent 10M INT8**：上游仓库标注 `license: other`，权重许可证尚未明确，仅限本机研究评估，不可再分发。
+- **VB-CABLE、Virtual Audio Cable**：独立的第三方产品，其安装程序、驱动及许可均不包含在本项目中。
+
+## 隐私边界
+
+声纹档案仅保存在本机当前 Windows 用户账户的 DPAPI 加密文件中，可随时通过程序删除或覆写；程序运行期间不发起网络请求。
+
+---
+
+<p align="center">
+  <img src="signature.svg" alt="Yrrlyb Signature" width="200">
+</p>

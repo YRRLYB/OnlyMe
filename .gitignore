@@ -48,3 +48,7 @@
 __pycache__/
 *.pyc
 .DS_Store
+
+# Local demo and evidence artifacts (generated locally, not tracked)
+/output/OnlyMe/demo/
+/output/OnlyMe/evidence/
